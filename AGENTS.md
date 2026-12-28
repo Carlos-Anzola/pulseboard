@@ -14,4 +14,6 @@
 ## Reglas de Código y Seguridad
 - Nunca hardcodear claves, tokens ni credenciales; usar variables de entorno documentadas en `.env.example`.
 - Priorizar Server Components por defecto; usar `"use client"` solo cuando haya interactividad real.
+- **Next.js:** En archivos de la App Router, no usar APIs del navegador (`window`, `localStorage`) ni hooks de React en Server Components; mover esa lógica a un componente cliente pequeño.
+- **Firebase:** No inicializar Firebase directamente dentro de componentes React; centralizar la configuración en módulos tipados y evitar crear más de una instancia de Firebase App.
 - Mantener cambios pequeños, tipados estrictamente y fáciles de auditar en diffs.
